@@ -1,0 +1,118 @@
+{
+    "_comment": "Window Configuration for MediaSyncM2 - Controls window size, position, and behavior",
+    "_version": "1.0",
+    "window": {
+        "borderless": {
+            "default": false,
+            "description": "Create borderless window (no title bar)",
+            "type": "boolean",
+            "value": false
+        },
+        "createInvisibleCursor": {
+            "default": true,
+            "description": "Create invisible cursor for hiding",
+            "type": "boolean",
+            "value": true
+        },
+        "displayNumber": {
+            "default": 0,
+            "description": "Monitor number for multi-monitor setup",
+            "max": 3,
+            "min": 0,
+            "type": "integer",
+            "value": 0
+        },
+        "dpiAware": {
+            "default": true,
+            "description": "Enable DPI awareness",
+            "type": "boolean",
+            "value": true
+        },
+        "enableFade": {
+            "default": false,
+            "description": "Enable window fade in/out effect (adds ~0.1~0.5ms overhead per frame via WS_EX_LAYERED)",
+            "type": "boolean",
+            "value": false
+        },
+        "escape_window_size_divisor": {
+            "default": 4,
+            "description": "Window size divisor when ESC is pressed (N = window becomes 1/N of original size)",
+            "max": 16,
+            "min": 2,
+            "type": "integer",
+            "value": 4
+        },
+        "fadeInDuration": {
+            "default": 1.0,
+            "description": "Fade in duration in seconds",
+            "max": 5.0,
+            "min": 0.1,
+            "type": "float",
+            "value": 1.0
+        },
+        "fadeOutDuration": {
+            "default": 0.5,
+            "description": "Fade out duration in seconds",
+            "max": 5.0,
+            "min": 0.1,
+            "type": "float",
+            "value": 0.5
+        },
+        "height": {
+            "default": 720,
+            "description": "Window height in pixels",
+            "max": 4320,
+            "min": 240,
+            "type": "integer",
+            "value": 720
+        },
+        "posX": {
+            "default": 100,
+            "description": "Window X position in pixels",
+            "max": 3840,
+            "min": 0,
+            "type": "integer",
+            "value": 100
+        },
+        "posY": {
+            "default": 100,
+            "description": "Window Y position in pixels",
+            "max": 2160,
+            "min": 0,
+            "type": "integer",
+            "value": 100
+        },
+        "resizable": {
+            "default": true,
+            "description": "Allow window resizing",
+            "type": "boolean",
+            "value": true
+        },
+        "showCursor": {
+            "default": true,
+            "description": "Show mouse cursor in window",
+            "type": "boolean",
+            "value": true
+        },
+        "system_window_size": {
+            "default": false,
+            "description": "Use monitor resolution for window size instead of config values",
+            "type": "boolean",
+            "value": false
+        },
+        "topMost": {
+            "default": false,
+            "description": "Keep window always on top",
+            "type": "boolean",
+            "value": false
+        },
+        "width": {
+            "default": 1280,
+            "description": "Window width in pixels",
+            "max": 7680,
+            "min": 320,
+            "type": "integer",
+            "value": 1280
+        }
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "_comment": "MediaSync M2 Network ?ㅼ젙 ?뚯씪",
+    "_version": "1.0.0",
+    "network": {
+        "auto_reconnect": {
+            "default": true,
+            "description": "Enable auto reconnect",
+            "type": "boolean",
+            "value": true
+        },
+        "command_processing_batch_size": {
+            "default": 10,
+            "description": "Commands processed per batch",
+            "max": 100,
+            "min": 1,
+            "type": "integer",
+            "value": 10
+        },
+        "command_queue_size": {
+            "default": 1024,
+            "description": "Network command queue size",
+            "max": 8192,
+            "min": 16,
+            "type": "integer",
+            "value": 1024
+        },
+        "connection_timeout_sec": {
+            "default": 10,
+            "description": "Connection timeout in seconds",
+            "max": 60,
+            "min": 1,
+            "type": "integer",
+            "value": 10
+        },
+        "display_num": {
+            "default": 1,
+            "description": "Display number",
+            "max": 16,
+            "min": 1,
+            "type": "integer",
+            "value": 1
+        },
+        "enable_connection_logging": {
+            "default": true,
+            "description": "Enable connection logs",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_data_logging": {
+            "default": false,
+            "description": "Enable data logs",
+            "type": "boolean",
+            "value": false
+        },
+        "enable_error_logging": {
+            "default": true,
+            "description": "Enable error logs",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_immediate_processing": {
+            "default": true,
+            "description": "Enable immediate command processing",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_keep_alive": {
+            "default": true,
+            "description": "Enable TCP keep-alive",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_no_delay": {
+            "default": true,
+            "description": "Enable TCP_NODELAY",
+            "type": "boolean",
+            "value": true
+        },
+        "enabled": {
+            "default": true,
+            "description": "Enable primary CMS network channel",
+            "type": "boolean",
+            "value": true
+        },
+        "imagecaster_enabled": {
+            "default": true,
+            "description": "Enable ImageCaster network channel",
+            "type": "boolean",
+            "value": true
+        },
+        "imagecaster_server_host": {
+            "default": "0.0.0.0",
+            "description": "ImageCaster listen host",
+            "type": "string",
+            "value": "0.0.0.0"
+        },
+        "imagecaster_server_port": {
+            "default": 17782,
+            "description": "ImageCaster listen port",
+            "max": 65535,
+            "min": 1,
+            "type": "integer",
+            "value": 17782
+        },
+        "keep_alive_interval": {
+            "default": 30,
+            "description": "Keep-alive interval in seconds",
+            "max": 300,
+            "min": 5,
+            "type": "integer",
+            "value": 30
+        },
+        "max_message_size": {
+            "default": 65536,
+            "description": "Maximum message size in bytes",
+            "max": 1048576,
+            "min": 1024,
+            "type": "integer",
+            "value": 65536
+        },
+        "receive_buffer_size": {
+            "default": 8192,
+            "description": "TCP receive buffer size in bytes",
+            "max": 1048576,
+            "min": 1024,
+            "type": "integer",
+            "value": 8192
+        },
+        "reconnect_interval_sec": {
+            "default": 5,
+            "description": "Reconnect interval in seconds",
+            "max": 60,
+            "min": 1,
+            "type": "integer",
+            "value": 5
+        },
+        "send_buffer_size": {
+            "default": 8192,
+            "description": "TCP send buffer size in bytes",
+            "max": 1048576,
+            "min": 1024,
+            "type": "integer",
+            "value": 8192
+        },
+        "server_host": {
+            "default": "127.0.0.1",
+            "description": "Primary CMS server host",
+            "type": "string",
+            "value": "127.0.0.1"
+        },
+        "server_port": {
+            "default": 17772,
+            "description": "Primary CMS server port",
+            "max": 65535,
+            "min": 1,
+            "type": "integer",
+            "value": 17772
+        }
+    }
+}

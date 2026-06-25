@@ -1,0 +1,38 @@
+MediaSync Spout test_sender setup for another Windows PC
+
+1. Extract this whole folder on the target PC.
+
+2. Install Python 3.12+ or uv on the target PC.
+   If uv is installed, install_requirements.bat will create .venv automatically.
+
+3. Run install_requirements.bat once.
+
+4. Put exactly one video or image file in one of these folders:
+   - Left PC/source:  videos\left
+   - Right PC/source: videos\right
+
+   Supported extensions:
+   Video: .mp4, .mov, .webm, .mkv, .avi, .m4v, .wmv
+   Image: .jpg, .jpeg, .png, .bmp, .tif, .tiff, .webp
+
+5. Run one of these:
+   - start_left.bat
+   - start_right.bat
+
+6. Spout source names:
+   - Left:  JejuToon_Dance_Left
+   - Right: JejuToon_Dance_Right
+
+7. If MediaSyncM2.exe is not found automatically, create:
+   mediasync_path.txt
+
+   Put only the full MediaSyncM2 folder path in that file. Example:
+   D:\MediaSync_11_14_21_Player\MediaSyncM2
+
+8. In MediaSync, map the matching Spout source name.
+
+Notes:
+- Do not run another sender with the same Spout source name at the same time.
+- The sender outputs 4320x1200 by default.
+- Still images are sent repeatedly at 30 fps for 10 seconds per loop by default.
+- Use Ctrl+C in the sender console window to stop the sender.

@@ -1,0 +1,30 @@
+{
+    "_comment": "HAP 디코더 설정 파일",
+    "_version": "1.0.0",
+    "buffers": {
+        "frame_buffer_size": {
+            "default": 10,
+            "description": "프레임 버퍼의 최대 크기 (개수 단위)",
+            "max": 50,
+            "min": 5,
+            "type": "integer",
+            "value": 10
+        },
+        "packet_buffer_size": {
+            "default": 100,
+            "description": "패킷 버퍼의 최대 크기 (개수 단위)",
+            "max": 1000,
+            "min": 10,
+            "type": "integer",
+            "value": 100
+        },
+        "packet_buffer_size_mb": {
+            "default": 50,
+            "description": "패킷 버퍼의 최대 메모리 크기 (MB 단위)",
+            "max": 500,
+            "min": 10,
+            "type": "integer",
+            "value": 50
+        }
+    }
+}

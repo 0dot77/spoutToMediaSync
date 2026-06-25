@@ -1,0 +1,14 @@
+{
+  "sender_name": "JejuToon_Dance",
+  "target_width": 4320,
+  "target_height": 1200,
+  "scale_mode": "stretch",
+  "fps_override": 0,
+  "image_duration_seconds": 10,
+  "image_fps": 30,
+  "loop": true,
+  "reload_folder_between_loops": true,
+  "status_frame_when_empty": true,
+  "file_extensions": [".mp4", ".mov", ".webm", ".mkv", ".avi", ".m4v", ".wmv", ".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"],
+  "image_extensions": [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"]
+}

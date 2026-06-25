@@ -1,0 +1,12 @@
+{
+    "_comment": "HAP Player 설정 파일",
+    "_version": "1.0.0",
+    "audio": {
+        "enabled": {
+            "default": true,
+            "description": "오디오 재생 활성화 여부",
+            "type": "boolean",
+            "value": true
+        }
+    }
+}

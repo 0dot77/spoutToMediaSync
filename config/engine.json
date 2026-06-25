@@ -1,0 +1,338 @@
+{
+    "_comment": "MediaSync M2 Engine ?ㅼ젙 ?뚯씪",
+    "_version": "1.0.0",
+    "delay": {
+        "global_delay": {
+            "default": 0,
+            "description": "湲濡쒕쾶 ?쒕젅??(ms ?⑥쐞, ?뚯닔 ?덉슜)",
+            "max": 5000,
+            "min": -5000,
+            "type": "integer",
+            "value": 0
+        }
+    },
+    "gpu_adapter": {
+        "adapter_index": {
+            "default": 0,
+            "description": "?ъ슜??GPU ?대뙌??踰덊샇 (selection_mode=manual???뚮쭔 ?곸슜)",
+            "max": 7,
+            "min": 0,
+            "type": "integer",
+            "value": 0
+        },
+        "log_available_adapters": {
+            "default": true,
+            "description": "?쒖옉 ???ъ슜 媛?ν븳 GPU ?대뙌??紐⑸줉 濡쒓퉭",
+            "type": "boolean",
+            "value": true
+        },
+        "selection_mode": {
+            "default": "auto",
+            "description": "GPU ?대뙌???좏깮 紐⑤뱶 (auto=NVIDIA ?곗꽑 ?먮룞 ?좏깮, manual=?섎룞 吏??",
+            "type": "string",
+            "value": "auto"
+        }
+    },
+    "logging": {
+        "enable_file_output": {
+            "default": false,
+            "description": "Enable file logging output",
+            "type": "boolean",
+            "value": false
+        },
+        "file_output_path": {
+            "default": "logs/engine.log",
+            "description": "濡쒓렇 ?뚯씪 寃쎈줈",
+            "type": "string",
+            "value": "logs/engine.log"
+        }
+    },
+    "nvidia_optimization": {
+        "enable_disable_dynamic_pstate": {
+            "default": false,
+            "description": "Dynamic P-State 鍮꾪솢?깊솕 (P0 ?꾩쟾 怨좎젙, ?щ????꾩슂)",
+            "type": "boolean",
+            "value": false
+        },
+        "enable_fxaa": {
+            "default": true,
+            "description": "Enable FXAA",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_max_performance_mode": {
+            "default": true,
+            "description": "理쒕? ?깅뒫 紐⑤뱶 ?쒖꽦??(Prefer Maximum Performance)",
+            "type": "boolean",
+            "value": true
+        },
+        "enabled": {
+            "default": true,
+            "description": "NVIDIA GPU 理쒖쟻??湲곕뒫 ?쒖꽦??(NVAPI ?ъ슜)",
+            "type": "boolean",
+            "value": true
+        },
+        "gpu_warmup_frames": {
+            "default": 120,
+            "description": "GPU Warm-up ?꾨젅????(P0 state ?꾪솚 諛??띿뒪泥?寃쎈줈 ?쒖꽦?붿슜, 0=鍮꾪솢?깊솕)",
+            "max": 300,
+            "min": 0,
+            "type": "integer",
+            "value": 120
+        }
+    },
+    "performance": {
+        "high_priority_mode": {
+            "default": true,
+            "description": "怨좎슦?좎닚??紐⑤뱶 ?쒖꽦??(Windows)",
+            "type": "boolean",
+            "value": true
+        },
+        "target_fps": {
+            "default": 60,
+            "description": "紐⑺몴 ?꾨젅?꾩쑉 (FPS, 沅뚯옣: 30/60/120/240)",
+            "max": 240,
+            "min": 30,
+            "type": "integer",
+            "value": 60
+        },
+        "timer_precision_enabled": {
+            "default": true,
+            "description": "怨좎젙諛 ??대㉧ ?쒖꽦??(Windows)",
+            "type": "boolean",
+            "value": true
+        }
+    },
+    "power_management": {
+        "force_high_performance_plan": {
+            "default": false,
+            "description": "?꾨줈洹몃옩 ?ㅽ뻾 ??Windows ?꾩썝 援ъ꽦?쒕? 怨좎꽦??紐⑤뱶濡?媛뺤젣 ?꾪솚 (醫낅즺 ??蹂듭썝)",
+            "type": "boolean",
+            "value": false
+        }
+    },
+    "renderer": {
+        "geometry_msaa_samples": {
+            "default": 4,
+            "description": "Geometry warp output MSAA sample count (1=disabled, recommended: 1/2/4/8)",
+            "max": 8,
+            "min": 1,
+            "type": "integer",
+            "value": 4
+        },
+        "max_frame_latency": {
+            "default": 1,
+            "description": "理쒕? ?꾨젅???덉씠?댁떆 (1~3 沅뚯옣)",
+            "max": 3,
+            "min": 1,
+            "type": "integer",
+            "value": 1
+        },
+        "offscreen_height": {
+            "default": 1200,
+            "description": "?ㅽ봽?ㅽ겕由??띿뒪泥??믪씠 (??媛?= 怨좏뭹吏? 硫붾え由?利앷?)",
+            "max": 16384,
+            "min": 480,
+            "type": "integer",
+            "value": 1200
+        },
+        "offscreen_width": {
+            "default": 3840,
+            "description": "?ㅽ봽?ㅽ겕由??띿뒪泥??덈퉬 (??媛?= 怨좏뭹吏? 硫붾え由?利앷?)",
+            "max": 16384,
+            "min": 640,
+            "type": "integer",
+            "value": 3840
+        },
+        "physical_output_final_blit_mode": {
+            "default": "copy",
+            "description": "Proxis physical output final blit mode (quad=warp shader, copy=pure copy)",
+            "type": "string",
+            "value": "copy"
+        },
+        "swapchain_buffer_count": {
+            "default": 2,
+            "description": "SwapChain 踰꾪띁 ??(2=?붾툝, 3=?몃━??",
+            "max": 3,
+            "min": 2,
+            "type": "integer",
+            "value": 2
+        }
+    },
+    "splash": {
+        "enabled": {
+            "default": false,
+            "description": "Enable splash screen",
+            "type": "boolean",
+            "value": false
+        },
+        "image_path": {
+            "default": "./splash.png",
+            "description": "?湲??붾㈃ ?대?吏 ?뚯씪 寃쎈줈",
+            "type": "string",
+            "value": "./splash.png"
+        },
+        "scale": {
+            "default": 0.15000000596046448,
+            "description": "?湲??붾㈃ ?대?吏 ?ш린 (?붾㈃ ?鍮?鍮꾩쑉, 0.15 = 15%)",
+            "max": 0.5,
+            "min": 0.05000000074505806,
+            "type": "float",
+            "value": 0.15000000596046448
+        },
+        "velocity_x": {
+            "default": 0.004999999888241291,
+            "description": "諛붿슫??X ?띾룄 (vsync???대룞??",
+            "max": 0.019999999552965164,
+            "min": 0.0010000000474974513,
+            "type": "float",
+            "value": 0.004999999888241291
+        },
+        "velocity_y": {
+            "default": 0.003000000026077032,
+            "description": "諛붿슫??Y ?띾룄 (vsync???대룞??",
+            "max": 0.019999999552965164,
+            "min": 0.0010000000474974513,
+            "type": "float",
+            "value": 0.003000000026077032
+        }
+    },
+    "spout": {
+        "default_receiver_type": {
+            "default": "DX",
+            "description": "Spout Receiver 湲곕낯 ???(GL=OpenGL, DX=DirectX, DirectShareHandle=理쒖냼 API)",
+            "type": "string",
+            "value": "DX"
+        }
+    },
+    "startup": {
+        "only_spout_mode": {
+            "enabled": {
+                "default": false,
+                "description": "Start Only Spout Mode on startup",
+                "type": "boolean",
+                "value": false
+            },
+            "layer": {
+                "default": 0,
+                "description": "Default layer for Only Spout Mode",
+                "max": 15,
+                "min": 0,
+                "type": "integer",
+                "value": 0
+            },
+            "layers": {
+                "default": [],
+                "description": "Optional list of spout layers to start on startup",
+                "type": "array",
+                "value": []
+            },
+            "play_delay_ms": {
+                "default": 3000,
+                "description": "Delay before auto play (ms)",
+                "max": 10000,
+                "min": 0,
+                "type": "integer",
+                "value": 3000
+            }
+        }
+    },
+    "system": {
+        "enable_console": {
+            "default": true,
+            "description": "肄섏넄李??앹꽦 ?щ? (Windows)",
+            "type": "boolean",
+            "value": true
+        }
+    },
+    "text_overlay": {
+        "scale": {
+            "default": 1.0,
+            "description": "?띿뒪???ㅻ쾭?덉씠 ?ш린 諛곗쑉 (1.0=湲곕낯, 0.66=66%)",
+            "max": 2.0,
+            "min": 0.30000001192092896,
+            "type": "float",
+            "value": 1.0
+        },
+        "warp_with_content": {
+            "default": false,
+            "description": "?띿뒪???ㅻ쾭?덉씠瑜??ㅽ봽?ㅽ겕由곗뿉 洹몃젮???뚰봽? ?④퍡 ?곸슜?좎? ?щ?",
+            "type": "boolean",
+            "value": false
+        }
+    },
+    "vsync_timer": {
+        "drop_detection_period": {
+            "default": 60,
+            "description": "VSync ?쒕∼ 媛먯? 二쇨린 (vsync ?⑥쐞)",
+            "max": 240,
+            "min": 2,
+            "type": "integer",
+            "value": 60
+        },
+        "enable_drop_detection": {
+            "default": true,
+            "description": "Enable VSync drop detection",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_drop_detection_logging": {
+            "default": true,
+            "description": "Enable drop detection logging",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_master_sync": {
+            "default": true,
+            "description": "Enable periodic master sync",
+            "type": "boolean",
+            "value": true
+        },
+        "enable_master_sync_logging": {
+            "default": true,
+            "description": "Enable master sync logging",
+            "type": "boolean",
+            "value": true
+        },
+        "gradual_correction_threshold": {
+            "default": 5,
+            "description": "?먯쭊??蹂댁젙 ?쒖옉 ?꾧퀎媛?(frame ?⑥쐞, ??媛??댁긽遺???먯쭊??蹂댁젙)",
+            "max": 30,
+            "min": 2,
+            "type": "integer",
+            "value": 5
+        },
+        "immediate_correction_threshold": {
+            "default": 30,
+            "description": "利됱떆 ?꾩껜 蹂댁젙 ?꾧퀎媛?(frame ?⑥쐞, ??媛??댁긽? 利됱떆 ?щ룞湲고솕)",
+            "max": 120,
+            "min": 10,
+            "type": "integer",
+            "value": 30
+        },
+        "master_sync_period": {
+            "default": 200,
+            "description": "Master ?숆린??二쇨린 (vsync ?⑥쐞)",
+            "max": 600,
+            "min": 60,
+            "type": "integer",
+            "value": 200
+        },
+        "max_correction_per_sync": {
+            "default": 2,
+            "description": "?쒕쾲??sync?먯꽌 理쒕? 蹂댁젙??(frame ?⑥쐞, ?먯쭊??蹂댁젙??",
+            "max": 10,
+            "min": 1,
+            "type": "integer",
+            "value": 2
+        }
+    },
+    "window": {
+        "use_spout_fullscreen_style": {
+            "default": false,
+            "description": "Spout ?곕え? ?좎궗???꾩껜?붾㈃ ?꾪솚 諛⑹떇???ъ슜 (?ㅽ????쒓굅/짹1px ?뺤옣)",
+            "type": "boolean",
+            "value": false
+        }
+    }
+}

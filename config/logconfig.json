@@ -1,0 +1,258 @@
+{
+    "_comment": "MediaSync M2 통합 로그 설정 파일",
+    "_version": "2.2.0",
+    "channels": {
+        "AUDIO": {
+            "enabled": {
+                "description": "AUDIO 채널 활성화 여부",
+                "type": "boolean",
+                "value": false
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "AUDIO 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 3
+                },
+                "maxSize": {
+                    "description": "AUDIO 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 10485760
+                },
+                "path": {
+                    "description": "AUDIO 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/audio.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "AUDIO 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                },
+                "file": {
+                    "description": "AUDIO 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                }
+            }
+        },
+        "DEFAULT": {
+            "enabled": {
+                "description": "DEFAULT 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "DEFAULT 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 3
+                },
+                "maxSize": {
+                    "description": "DEFAULT 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 10485760
+                },
+                "path": {
+                    "description": "DEFAULT 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/default.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "DEFAULT 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                },
+                "file": {
+                    "description": "DEFAULT 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                }
+            }
+        },
+        "DIAGNOSTIC": {
+            "enabled": {
+                "description": "DIAGNOSTIC 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "DIAGNOSTIC 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 10
+                },
+                "maxSize": {
+                    "description": "DIAGNOSTIC 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 20971520
+                },
+                "path": {
+                    "description": "DIAGNOSTIC 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/diagnostic.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "DIAGNOSTIC 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                },
+                "file": {
+                    "description": "DIAGNOSTIC 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                }
+            }
+        },
+        "ENGINE": {
+            "enabled": {
+                "description": "ENGINE 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "ENGINE 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 3
+                },
+                "maxSize": {
+                    "description": "ENGINE 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 10485760
+                },
+                "path": {
+                    "description": "ENGINE 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/engine.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "ENGINE 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                },
+                "file": {
+                    "description": "ENGINE 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                }
+            }
+        },
+        "NETWORK": {
+            "enabled": {
+                "description": "NETWORK 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "NETWORK 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 3
+                },
+                "maxSize": {
+                    "description": "NETWORK 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 10485760
+                },
+                "path": {
+                    "description": "NETWORK 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/network.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "NETWORK 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                },
+                "file": {
+                    "description": "NETWORK 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                }
+            }
+        },
+        "TIMING": {
+            "enabled": {
+                "description": "TIMING 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "TIMING 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 10
+                },
+                "maxSize": {
+                    "description": "TIMING 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 20971520
+                },
+                "path": {
+                    "description": "TIMING 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/timing.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "TIMING 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                },
+                "file": {
+                    "description": "TIMING 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                }
+            }
+        },
+        "VIDEO": {
+            "enabled": {
+                "description": "VIDEO 채널 활성화 여부",
+                "type": "boolean",
+                "value": true
+            },
+            "file": {
+                "maxFiles": {
+                    "description": "VIDEO 채널 로그 파일 개수",
+                    "type": "integer",
+                    "value": 3
+                },
+                "maxSize": {
+                    "description": "VIDEO 채널 로그 파일 최대 크기 (bytes)",
+                    "type": "integer",
+                    "value": 10485760
+                },
+                "path": {
+                    "description": "VIDEO 채널 로그 파일 경로",
+                    "type": "string",
+                    "value": "logs/video.log"
+                }
+            },
+            "output": {
+                "console": {
+                    "description": "VIDEO 채널 콘솔 출력 여부",
+                    "type": "boolean",
+                    "value": false
+                },
+                "file": {
+                    "description": "VIDEO 채널 파일 출력 여부",
+                    "type": "boolean",
+                    "value": true
+                }
+            }
+        }
+    }
+}
